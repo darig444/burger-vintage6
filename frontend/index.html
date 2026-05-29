@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Burger Vintage</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+
+    <nav>
+        <div class="logo">Burger Vintage</div>
+
+        <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#menu">Menú</a></li>
+            <li><a href="#carrito">Carrito</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+    </nav>
+
+</header>
+
+<!-- HERO -->
+
+<section class="hero" id="inicio">
+
+    <div class="hero-content">
+        <h1>BURGER VINTAGE</h1>
+        <p>El placer de una buena carne🍔</p>
+        <a href="#menu" class="btn">Ver Menú</a>
+    </div>
+
+</section>
+
+<!-- MENÚ -->
+
+<h2 class="titulo" id="menu">Nuestro Menú</h2>
+
+<div id="contenedor">
+
+    <!-- 🍔 HAMBURGUESAS -->
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?q=80&w=1000">
+        <div class="card-content">
+            <h2>Classic Vintage</h2>
+            <p>Carne, queso cheddar y salsa especial.</p>
+            <h3>₡4500</h3>
+            <button onclick="agregarCarrito('Classic Vintage', 4500)">Agregar</button>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1550547660-d9450f859349?q=80&w=1000">
+        <div class="card-content">
+            <h2>Double Retro</h2>
+            <p>Doble carne, queso y bacon.</p>
+            <h3>₡6500</h3>
+            <button onclick="agregarCarrito('Double Retro', 6500)">Agregar</button>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1520072959219-c595dc870360?q=80&w=1000">
+        <div class="card-content">
+            <h2>BBQ Smoke</h2>
+            <p>Salsa BBQ y cebolla crispy.</p>
+            <h3>₡5800</h3>
+            <button onclick="agregarCarrito('BBQ Smoke', 5800)">Agregar</button>
+        </div>
+    </div>
+
+    <!-- 🥤 BATIDOS -->
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?q=80&w=1000">
+        <div class="card-content">
+            <h2>Chocolate Shake</h2>
+            <p>Batido cremoso de chocolate.</p>
+            <h3>₡3500</h3>
+            <button onclick="agregarCarrito('Chocolate Shake', 3500)">Agregar</button>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1505252585461-04db1eb84625?q=80&w=1000">
+        <div class="card-content">
+            <h2>Fresa Vintage</h2>
+            <p>Batido de fresa natural.</p>
+            <h3>₡3200</h3>
+            <button onclick="agregarCarrito('Fresa Vintage', 3200)">Agregar</button>
+        </div>
+    </div>
+
+    <div class="card">
+        <img src="https://images.unsplash.com/photo-1626074353765-517a681e40be?q=80&w=1000">
+        <div class="card-content">
+            <h2>Alitas BBQ</h2>
+            <p>Alitas Crispy bañadas en BBQ.</p>
+            <h3>₡3800</h3>
+            <button onclick="agregarCarrito('Oreo Crunch', 3800)">Agregar</button>
+        </div>
+    </div>
+
+</div>
+
+<!-- 🛒 CARRITO -->
+
+<section class="carrito" id="carrito">
+
+    <h2>🛒 Tu Pedido</h2>
+
+    <ul id="lista-carrito"></ul>
+
+    <h3 id="total">Total: ₡0</h3>
+
+    <!-- 💥 BOTÓN DE COMPRA -->
+    <button onclick="comprar()" class="comprar-btn">
+        Comprar ahora
+    </button>
+
+    <div id="mensaje-compra"></div>
+
+    <button onclick="vaciarCarrito()" class="vaciar">
+        Vaciar carrito
+    </button>
+
+</section>
+
+<!-- CONTACTO -->
+
+<section class="contacto" id="contacto">
+
+    <h2>Contáctanos</h2>
+
+    <div class="contacto-contenedor">
+
+        <div class="contacto-info">
+            <h3>📍 Ubicación</h3>
+            <p>Aserrí, Costa Rica</p>
+
+            <h3>📞 Teléfono</h3>
+            <p>+506 8888-8888</p>
+
+            <h3>📧 Correo</h3>
+            <p>burgervintage@gmail.com</p>
+        </div>
+
+        <form class="contacto-form">
+            <input type="text" placeholder="Nombre">
+            <input type="email" placeholder="Correo">
+            <textarea placeholder="Mensaje"></textarea>
+            <button type="submit">Enviar</button>
+        </form>
+
+    </div>
+
+</section>
+
+<footer>
+    <p>© 2026 Burger Vintage</p>
+</footer>
+
+<button id="btnTop" onclick="irArriba()">⬆</button>
+
+<script src="app.js"></script>
+
+</body>
+</html>
